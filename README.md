@@ -3,7 +3,7 @@
 
 ## Overview
 
-This sample demonstrates how to create and customize bubble visualizations in the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component within a hosted Blazor WebAssembly application. The implementation shows how bubbles can be used to represent geographic data values on a map and how their appearance can be customized to improve data interpretation. The sample also demonstrates multiple bubble groups, different bubble types, and tooltip formatting techniques that help users explore geographic datasets through interactive visual representations.
+This sample demonstrates how to create and customize bubble visualizations in the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component within a Blazor WebAssembly application targeting .NET 10. The implementation shows how bubbles can be used to represent geographic data values on a map and how their appearance can be customized to improve data interpretation. The sample also demonstrates multiple bubble groups, different bubble types, and tooltip formatting techniques that help users explore geographic datasets through interactive visual representations.
 
 **Examples**: https://blazor.syncfusion.com/demos/maps/bubble?theme=bootstrap5
 
@@ -23,21 +23,20 @@ This sample demonstrates how to create and customize bubble visualizations in th
 ## Prerequisites
 
 - Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- .NET 10 SDK
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file:
+2. Open the project file:
 
-   `AddingCustomBubbles.sln`
+   `AddingCustomBubbles.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 
