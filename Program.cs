@@ -1,4 +1,4 @@
-using AddingCustomBubbles.Client;
+using AddingCustomBubbles;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using Syncfusion.Blazor;
